@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-night-950 text-gray-100 antialiased;
+  }
+
+  ::selection {
+    @apply bg-night-accent/40 text-white;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-night-accent via-night-gold to-night-purple bg-clip-text text-transparent;
+  }
+
+  .hero-glow {
+    background: radial-gradient(
+      ellipse 80% 60% at 50% -20%,
+      rgba(233, 69, 96, 0.25),
+      transparent
+    );
+  }
+
+  .section-glow {
+    background: radial-gradient(
+      ellipse 60% 40% at 50% 0%,
+      rgba(123, 44, 191, 0.12),
+      transparent
+    );
+  }
+}
